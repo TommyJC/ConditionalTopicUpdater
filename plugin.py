@@ -22,7 +22,7 @@ class SlackwareTopic(base.ConditionalTopicUpdater):
 
         self._latest_stable_slackware_version = "15.0"
         self._changelog_url = "http://ftp.slackware.com/pub/slackware/slackware64-" + self._latest_stable_slackware_version + "/ChangeLog.txt"
-        self._check_changelog_interval = 20
+        self._check_changelog_interval = 600
         self._stored_changelog_full_path = "/tmp/" + self._changelog_url.rsplit('/', 1)[-1]
 
         supybot.schedule.addPeriodicEvent(self.interval_action, self._check_changelog_interval, name = self.name(), now = False)
