@@ -18,7 +18,7 @@ class SlackwareTopic(base.ConditionalTopicUpdater):
     def __init__(self, irc):
         super().__init__(irc)
 
-        self._set_channel_name("#slackbottest")
+        self._set_channel_name("##slackware")
 
         self._latest_stable_slackware_version = "15.0"
         self._changelog_url = "http://ftp.slackware.com/pub/slackware/slackware64-" + self._latest_stable_slackware_version + "/ChangeLog.txt"
